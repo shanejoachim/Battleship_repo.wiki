@@ -1,2 +1,2 @@
-#BattleShips - You sunk my battleship.
+#GOD DAMN COREY SUNK THE BATTLESHIP;
 
