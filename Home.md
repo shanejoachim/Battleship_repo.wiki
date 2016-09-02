@@ -1,2 +1,1 @@
-#GOD DAMN COREY SUNK THE BATTLESHIP;
-
+Project Battleship
