@@ -1,0 +1,3 @@
+# Report on the Commenting & Missing Items
+
+Through out the code, the most of the 26 code files, contain some form of comments and notation. The code is really well formatted and contains in a XML form summary. The XML Summaries contain crucial information on how the each block of code work and effect the game play. An example of this can be seen in the GameState file where you can see each and every single enum value is attached with commenting to show the developers the reason for each and every enum value. That being said some of the files don't include commenting or XML summaries which explain the purpose of that particular code block or the code file. Some of the files also don't include proper references and contained syntax errors too.
