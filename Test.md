@@ -1,1 +1,1 @@
-![](http://i.imgur.com/8U7k7Ar.png)
+![](https://github.com/coreyjenkins/Battleship_repo/blob/master/1.Grid%20problem.png)
